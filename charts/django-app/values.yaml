@@ -3,7 +3,7 @@ image:
   # URL репозиторію передає Terraform через параметри Argo CD Application
   repository: ""
   # Тег оновлює Jenkins після кожної збірки (див. Jenkinsfile)
-  tag: "none"
+  tag: "1-a300995"
   pullPolicy: IfNotPresent
 
 service:
